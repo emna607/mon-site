@@ -38,9 +38,9 @@ function envoyerMessage() {
     retour.className = "message-ok";
     retour.textContent = "Votre messagerie va s'ouvrir : il reste à cliquer sur Envoyer.";
 
-    window.location.href = "mailto:" + monEmail
+    window.open("mailto:" + monEmail
         + "?subject=" + encodeURIComponent(sujet)
-        + "&body=" + encodeURIComponent(texte);
+        + "&body=" + encodeURIComponent(texte));
 }
 
 document.getElementById("envoyer").addEventListener("click", envoyerMessage);
