@@ -1,5 +1,3 @@
-var monEmail = "emnagar55@gmail.com";
-
 function emailCorrect(email) {
     var arobase = email.indexOf("@");
     var point = email.lastIndexOf(".");
@@ -32,15 +30,9 @@ function envoyerMessage() {
         return;
     }
 
-    var texte = message + "\n\n" + nom + "\n" + email;
-
-    var retour = document.getElementById("retourContact");
-    retour.className = "message-ok";
-    retour.textContent = "Votre messagerie va s'ouvrir : il reste à cliquer sur Envoyer.";
-
-    window.open("mailto:" + monEmail
-        + "?subject=" + encodeURIComponent(sujet)
-        + "&body=" + encodeURIComponent(texte));
+    var fenetre = window.open("", "", "width=400,height=300");
+    fenetre.document.write("<h1>Bienvenue " + nom + " !</h1>");
+    fenetre.document.write("<p>Merci pour votre visite.</p>");
 }
 
 document.getElementById("envoyer").addEventListener("click", envoyerMessage);
