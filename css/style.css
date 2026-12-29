@@ -1,0 +1,344 @@
+/* style.css : la seule feuille de style du site */
+
+/* ========== 1. GÉNÉRAL ========== */
+
+/* Enlève les marges ajoutées par le navigateur */
+* {
+    margin: 0px;
+}
+
+body {
+    background-color: #fff3f7;
+    background-image: url(../images/fond.svg);
+    color: #4a2338;
+    line-height: 160%;
+}
+
+body, input, textarea, .bouton {
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+/* Les trois grandes parties : même largeur, centrées */
+header, main, footer {
+    width: 92%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 0px;
+}
+
+h1, h2, h3, #note {
+    color: #a32a64;
+    font-family: Georgia, serif;
+    font-style: italic;
+    line-height: 130%;
+    margin-bottom: 15px;
+}
+
+h1, #note {
+    font-size: 2.2em;
+}
+
+/* Un petit noeud à gauche de chaque titre h2 */
+h2 {
+    font-size: 1.7em;
+    background-image: url(../images/noeud.svg);
+    background-repeat: no-repeat;
+    background-position: left center;
+    padding-left: 48px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+ul, ol {
+    padding-left: 24px;
+}
+
+a {
+    color: #a32a64;
+}
+
+img {
+    max-width: 100%;
+}
+
+footer, figcaption {
+    font-size: 0.9em;
+    text-align: center;
+}
+
+footer {
+    border-top: 4px dotted #f3a6c6;
+}
+
+/* Cache un élément : quiz.js ajoute ou enlève cette classe */
+.cache {
+    display: none;
+}
+
+
+/* ========== 2. BLOCS ET BOUTONS ========== */
+
+section, aside, .colonnes {
+    margin-bottom: 45px;
+}
+
+/* Éléments côte à côte */
+header, nav, .presentation, .colonnes, .en-bref ul {
+    display: flex;
+    gap: 25px;
+}
+
+/* Éléments l'un sous l'autre */
+.carte-lien, .champ, fieldset {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Prend toute la place libre */
+.colonne, .titre-site, .texte, .carte-lien p, .en-bref li {
+    flex: 1;
+}
+
+.colonne, .aide {
+    margin-bottom: 0px;
+}
+
+/* Blocs blancs arrondis */
+.carte, .cadre, fieldset {
+    background-color: white;
+    border: 2px solid #f9cfe0;
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: 0px 6px 16px rgba(194, 56, 122, 0.15);
+}
+
+/* Tout ce qui est écrit en blanc sur rose foncé */
+.bouton, .actif, legend, th {
+    background-color: #c2387a;
+    color: white;
+}
+
+.bouton, nav a, legend, fieldset label {
+    border-radius: 30px;
+    padding: 8px 16px;
+}
+
+.bouton, nav a, legend, .titre-site, .champ label, #note {
+    font-weight: bold;
+}
+
+.bouton {
+    border: 2px solid #c2387a;
+    text-align: center;
+}
+
+.bouton, fieldset label {
+    cursor: pointer;
+}
+
+.bouton, .titre-site, nav a {
+    text-decoration: none;
+}
+
+.bouton:hover, nav a:hover, fieldset label:hover {
+    background-color: #fbc4da;
+    color: #4a2338;
+}
+
+
+/* ========== 3. MENU ========== */
+
+header {
+    border-bottom: 4px dotted #f3a6c6;
+}
+
+.titre-site {
+    font-family: Georgia, serif;
+    font-size: 1.5em;
+    font-style: italic;
+    line-height: 44px;
+}
+
+nav {
+    gap: 4px;
+}
+
+/* Centre les liens en hauteur */
+nav a {
+    margin: auto;
+}
+
+
+/* ========== 4. ACCUEIL ========== */
+
+.presentation {
+    gap: 45px;
+    padding: 45px 30px;
+    border-radius: 40px;
+    background-image: linear-gradient(to right, #fbc4da, #dfcbf9);
+}
+
+/* Repère pour placer le noeud sur la photo */
+.portrait {
+    position: relative;
+    margin: auto;
+}
+
+/* Cercle : ce qui dépasse de la photo est coupé */
+.rond {
+    width: 210px;
+    height: 210px;
+    overflow: hidden;
+    border: 8px solid white;
+    border-radius: 50%;
+}
+
+.noeud {
+    position: absolute;
+    top: -28px;
+    left: 58px;
+    width: 110px;
+}
+
+.en-bref {
+    background-color: #f3e9ff;
+    border-color: #dfcbf9;
+}
+
+.en-bref ul {
+    list-style-type: none;
+    padding: 0px;
+}
+
+
+/* ========== 5. PARCOURS ========== */
+
+/* Sur petit écran, le tableau défile dans son bloc */
+.defilement {
+    overflow: auto;
+}
+
+.defilement, .projet-principal, fieldset, #correction {
+    margin-bottom: 25px;
+}
+
+table, .cadre img, video {
+    width: 100%;
+}
+
+th, td {
+    text-align: left;
+    padding: 12px 15px;
+    border-radius: 10px;
+}
+
+td {
+    background-color: white;
+    border: 1px solid #f9cfe0;
+}
+
+/* Vidéo centrée */
+.video {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Des petits coeurs à la place des puces */
+.liste {
+    list-style-image: url(../images/coeur.svg);
+}
+
+.liste li {
+    margin-bottom: 10px;
+}
+
+/* Phrase placée juste après un titre */
+h1 + .role, .projet h3 + p, caption {
+    font-style: italic;
+}
+
+/* Espace au-dessus d'un titre placé juste après une liste, et du résultat du quiz */
+ul + h2, #resultat {
+    margin-top: 25px;
+}
+
+
+/* ========== 6. QUIZ ET CONTACT ========== */
+
+/* Vert si la réponse est juste, rouge si elle est fausse */
+.juste, .faux {
+    padding: 10px 18px;
+    margin-bottom: 8px;
+    border-radius: 20px;
+}
+
+.juste {
+    background-color: #d8f2de;
+}
+
+.faux {
+    background-color: #ffd9d3;
+}
+
+.juste, .message-ok {
+    color: #125c28;
+}
+
+.faux, .message-erreur {
+    color: #8f1610;
+}
+
+#correction {
+    list-style-position: inside;
+}
+
+.aide {
+    width: 280px;
+}
+
+.champ {
+    margin-bottom: 18px;
+}
+
+/* Les champs de texte, mais pas les boutons radio */
+input[type="text"], input[type="email"], textarea {
+    border: 2px solid #d0709c;
+    border-radius: 15px;
+    padding: 10px 14px;
+}
+
+input:focus, textarea:focus {
+    background-color: #f3e9ff;
+}
+
+
+/* ========== 7. MEDIA QUERIES ========== */
+
+/* Tablettes : 1024px de large ou moins */
+@media (max-width: 1024px) {
+    header, .colonnes {
+        gap: 12px;
+    }
+
+    .titre-site {
+        font-size: 1.15em;
+    }
+
+    nav a {
+        padding: 8px 6px;
+    }
+}
+
+/* Téléphones : 600px de large ou moins, tout passe en colonne */
+@media (max-width: 600px) {
+    header, .presentation, .colonnes, .en-bref ul {
+        flex-direction: column;
+    }
+
+    .aide {
+        width: auto;
+    }
+}

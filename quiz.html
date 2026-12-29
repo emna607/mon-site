@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Site d'Emna</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- En-tête : titre du site, menu -->
+    <header id="haut">
+        <a class="titre-site" href="index.html">Le site d'Emna &hearts;</a>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a class="actif" href="quiz.html">Quiz</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Quiz : me connaissez-vous ?</h1>
+
+        <aside class="carte">
+            <h2>Les règles</h2>
+            <ul class="liste">
+                <li>10 questions sur moi, une seule bonne réponse par question.</li>
+                <li>1 point par bonne réponse : la note est sur 10.</li>
+                <li>Il faut répondre à toutes les questions avant de valider.</li>
+                <li>Un indice : toutes les réponses sont dans la page <a href="parcours.html">Parcours</a>.</li>
+            </ul>
+        </aside>
+
+        <!-- Les boutons radio d'une même question ont le même name -->
+        <form id="formQuiz">
+
+            <section>
+                <h2>Ma formation</h2>
+                <fieldset>
+                    <legend>1. En quoi suis-je diplômée ?</legend>
+                    <label><input type="radio" name="q1" value="En génie civil"> En génie civil</label>
+                    <label><input type="radio" name="q1" value="En systèmes embarqués"> En systèmes embarqués</label>
+                    <label><input type="radio" name="q1" value="En marketing"> En marketing</label>
+                </fieldset>
+                <fieldset>
+                    <legend>2. Où est-ce que j'étudie en 2026-2027 ?</legend>
+                    <label><input type="radio" name="q2" value="À l'ISET"> À l'ISET</label>
+                    <label><input type="radio" name="q2" value="À l'ENIS"> À l'ENIS</label>
+                    <label><input type="radio" name="q2" value="À l'IIT"> À l'IIT</label>
+                </fieldset>
+                <fieldset>
+                    <legend>3. Quel baccalauréat ai-je obtenu ?</legend>
+                    <label><input type="radio" name="q3" value="Baccalauréat technique"> Baccalauréat technique</label>
+                    <label><input type="radio" name="q3" value="Baccalauréat lettres"> Baccalauréat lettres</label>
+                    <label><input type="radio" name="q3" value="Baccalauréat sport"> Baccalauréat sport</label>
+                </fieldset>
+            </section>
+
+            <section>
+                <h2>Mes stages</h2>
+                <fieldset>
+                    <legend>4. Quel était le sujet de mon projet de fin d'études ?</legend>
+                    <label><input type="radio" name="q4" value="La réservation de voyages"> La réservation de voyages</label>
+                    <label><input type="radio" name="q4" value="La surveillance thermique industrielle"> La surveillance thermique industrielle</label>
+                    <label><input type="radio" name="q4" value="La vente de vêtements"> La vente de vêtements</label>
+                </fieldset>
+                <fieldset>
+                    <legend>5. Quel microcontrôleur ai-je utilisé dans mon projet de fin d'études ?</legend>
+                    <label><input type="radio" name="q5" value="ESP32"> ESP32</label>
+                    <label><input type="radio" name="q5" value="STM32"> STM32</label>
+                    <label><input type="radio" name="q5" value="Arduino Uno"> Arduino Uno</label>
+                </fieldset>
+                <fieldset>
+                    <legend>6. Quel framework ai-je utilisé pendant mon stage chez Unilog ?</legend>
+                    <label><input type="radio" name="q6" value="React"> React</label>
+                    <label><input type="radio" name="q6" value="Laravel"> Laravel</label>
+                    <label><input type="radio" name="q6" value="Angular"> Angular</label>
+                </fieldset>
+                <fieldset>
+                    <legend>7. Avec quel outil ai-je créé un site e-commerce chez E.D.S ?</legend>
+                    <label><input type="radio" name="q7" value="Shopify"> Shopify</label>
+                    <label><input type="radio" name="q7" value="WordPress"> WordPress</label>
+                    <label><input type="radio" name="q7" value="Wix"> Wix</label>
+                </fieldset>
+            </section>
+
+            <section>
+                <h2>Mes projets et activités</h2>
+                <fieldset>
+                    <legend>8. Que faut-il scanner dans mon application « Mystère Gourmand » ?</legend>
+                    <label><input type="radio" name="q8" value="Une carte NFC"> Une carte NFC</label>
+                    <label><input type="radio" name="q8" value="Un code-barres"> Un code-barres</label>
+                    <label><input type="radio" name="q8" value="Une photo du plat"> Une photo du plat</label>
+                </fieldset>
+                <fieldset>
+                    <legend>9. Quel était mon rôle dans le club de robotique ARCI ?</legend>
+                    <label><input type="radio" name="q9" value="Présidente"> Présidente</label>
+                    <label><input type="radio" name="q9" value="Trésorière"> Trésorière</label>
+                    <label><input type="radio" name="q9" value="Responsable média"> Responsable média</label>
+                </fieldset>
+                <fieldset>
+                    <legend>10. Quelles langues est-ce que je parle ?</legend>
+                    <label><input type="radio" name="q10" value="Arabe, français et italien"> Arabe, français et italien</label>
+                    <label><input type="radio" name="q10" value="Arabe, français et anglais"> Arabe, français et anglais</label>
+                    <label><input type="radio" name="q10" value="Arabe, anglais et allemand"> Arabe, anglais et allemand</label>
+                </fieldset>
+            </section>
+
+            <p id="erreurQuiz" class="message-erreur"></p>
+            <button type="button" id="valider" class="bouton">Valider</button>
+        </form>
+
+        <!-- Résultat : caché au départ, rempli par quiz.js -->
+        <section id="resultat" class="cache">
+            <h2>Résultat</h2>
+            <p id="note"></p>
+            <h3>Les réponses correctes</h3>
+            <ol id="correction"></ol>
+            <button type="button" id="recommencer" class="bouton">Recommencer</button>
+        </section>
+
+    </main>
+
+    <!-- Pied de page : le même sur toutes les pages -->
+    <footer>
+        <p>&copy; 2026 Le site d'Emna - Mini-projet de Programmation Web I, 1ère année GI</p>
+        <p><a href="contact.html">Me contacter</a> | <a href="#haut">Retour en haut</a></p>
+    </footer>
+
+    <script src="js/quiz.js"></script>
+</body>
+</html>

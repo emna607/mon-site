@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Site d'Emna</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- En-tête : titre du site, menu -->
+    <header id="haut">
+        <a class="titre-site" href="index.html">Le site d'Emna &hearts;</a>
+        <nav>
+            <a class="actif" href="index.html">Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Présentation : photo, biographie -->
+        <section class="presentation">
+            <figure class="portrait">
+                <div class="rond">
+                    <img src="images/photo.jpeg" alt="Photo d'Emna">
+                </div>
+                <img class="noeud" src="images/noeud.svg" alt="">
+            </figure>
+            <div class="texte">
+                <h1>Emna Gargouri</h1>
+                <p class="role">Étudiante en 1ère année GI à l'IIT</p>
+                <p>
+                    Bienvenue sur mon site personnel ! Je l'ai créé pour le mini-projet
+                    de Programmation Web I. Vous y trouverez mon parcours, un quiz
+                    et un formulaire pour m'écrire.
+                </p>
+                <p>
+                    Je suis diplômée en systèmes embarqués et spécialisée en programmation,
+                    électronique et IoT. J'ai un fort esprit d'équipe et je m'adapte facilement.
+                </p>
+            </div>
+        </section>
+
+        <!-- Boutons vers les autres pages -->
+        <section>
+            <h2>Découvrir le site</h2>
+            <div class="colonnes">
+                <article class="carte colonne carte-lien">
+                    <h3>Mon parcours</h3>
+                    <p>Ma formation, mes compétences, mes projets et mes passions.</p>
+                    <a class="bouton" href="parcours.html">Voir mon parcours</a>
+                </article>
+                <article class="carte colonne carte-lien">
+                    <h3>Le quiz</h3>
+                    <p>10 questions sur moi et mon parcours, avec la note et la correction.</p>
+                    <a class="bouton" href="quiz.html">Faire le quiz</a>
+                </article>
+                <article class="carte colonne carte-lien">
+                    <h3>Me contacter</h3>
+                    <p>Un formulaire simple pour m'envoyer un email.</p>
+                    <a class="bouton" href="contact.html">Écrire un message</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Informations complémentaires -->
+        <aside class="carte en-bref">
+            <h2>En bref</h2>
+            <ul>
+                <li><strong>Formation</strong><br>1ère année GI à l'IIT, 2026-2027</li>
+                <li><strong>Diplôme</strong><br>Systèmes embarqués (ISET)</li>
+                <li><strong>Spécialités</strong><br>Programmation, électronique, IoT</li>
+                <li><strong>Langues</strong><br>Arabe, français, anglais</li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <!-- Pied de page : le même sur toutes les pages -->
+    <footer>
+        <p>&copy; 2026 Le site d'Emna - Mini-projet de Programmation Web I, 1ère année GI</p>
+        <p><a href="contact.html">Me contacter</a> | <a href="#haut">Retour en haut</a></p>
+    </footer>
+</body>
+</html>

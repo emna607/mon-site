@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parcours - Site d'Emna</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- En-tête : titre du site, menu -->
+    <header id="haut">
+        <a class="titre-site" href="index.html">Le site d'Emna &hearts;</a>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a class="actif" href="parcours.html">Parcours</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Mon parcours</h1>
+
+        <!-- Diplômes : tableau et images -->
+        <section>
+            <h2>Formation et diplômes</h2>
+            <p>
+                Je suis actuellement en 1ère année GI à l'Institut International
+                de Technologie (IIT), pour l'année universitaire 2026-2027.
+            </p>
+
+            <div class="defilement">
+                <table>
+                    <caption>Mes diplômes</caption>
+                    <thead>
+                        <tr>
+                            <th>Année</th>
+                            <th>Diplôme</th>
+                            <th>Établissement</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Une ligne <tr> par diplôme, du plus récent au plus ancien -->
+                        <tr>
+                            <td>2025-2026</td>
+                            <td>Diplôme en systèmes embarqués</td>
+                            <td>Institut Supérieur des Études Technologiques (ISET)</td>
+                        </tr>
+                        <tr>
+                            <td>2022-2023</td>
+                            <td>Baccalauréat technique</td>
+                            <td>Lycée Monji Slim</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="colonnes">
+                <figure class="cadre colonne">
+                    <img src="images/diplome.jpg" alt="Photo de mon diplôme">
+                    <figcaption>Mon diplôme en systèmes embarqués (ISET, 2025-2026)</figcaption>
+                </figure>
+                <figure class="cadre colonne">
+                    <img src="images/iit.jpg" alt="Bâtiments de l'IIT, façade avec le logo de l'institut">
+                    <figcaption>L'Institut International de Technologie (IIT), où j'étudie</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Compétences et passions : listes -->
+        <div class="colonnes">
+            <section class="carte colonne">
+                <h2>Compétences</h2>
+                <ul class="liste">
+                    <li><strong>Web :</strong> HTML, CSS et JavaScript (cours de Programmation Web I)</li>
+                    <li><strong>Programmation :</strong> C, C++ et Python</li>
+                    <li><strong>Systèmes embarqués et IoT :</strong> Arduino, ESP32 et Raspberry Pi</li>
+                    <li><strong>Électronique :</strong> conception et simulation de circuits (Proteus)</li>
+                    <li><strong>Logiciel et mobile :</strong> Flutter et Qt Designer</li>
+                    <li><strong>Bases de données et cloud :</strong> MySQL et Firebase</li>
+                    <li><strong>Outils :</strong> Git</li>
+                    <li><strong>Langues :</strong> arabe, français et anglais</li>
+                </ul>
+            </section>
+            <aside class="carte colonne">
+                <h2>Passions</h2>
+                <ul class="liste">
+                    <li>Le karaté</li>
+                    <li>La gymnastique</li>
+                    <li>La peinture</li>
+                    <li>Regarder des films</li>
+                </ul>
+                <h2>Vie associative</h2>
+                <p>
+                    Responsable média de l'Autonomous Robotics Club ISET Sfax (ARCI),
+                    mandat 2025-2026.
+                </p>
+            </aside>
+        </div>
+
+        <!-- Stages : un article par stage, du plus récent au plus ancien -->
+        <section>
+            <h2>Stages</h2>
+            <article class="carte projet projet-principal">
+                <h3>Projet de fin d'études</h3>
+                <p>Système intelligent de surveillance thermique industrielle</p>
+                <p><strong>Entreprise :</strong> G.T.I (Général Technique Industrie)</p>
+                <p><strong>Période :</strong> février 2026 - mai 2026</p>
+                <p>
+                    <strong>Objectif :</strong> concevoir et réaliser un système IoT
+                    qui surveille la température, avec une application mobile.
+                </p>
+                <ul class="liste">
+                    <li><strong>Matériel :</strong> capteurs de température (thermocouple K) et de courant (ACS712), badge RFID et microcontrôleur ESP32</li>
+                    <li><strong>Backend :</strong> services développés avec Spring Boot et base de données Firebase</li>
+                    <li><strong>Application Flutter :</strong> supervision en temps réel, alertes instantanées et assistance vocale IA (Gemini)</li>
+                </ul>
+            </article>
+            <div class="colonnes">
+                <article class="carte colonne projet">
+                    <h3>Stage de perfectionnement</h3>
+                    <p>Application web de gestion d'entreprise</p>
+                    <p><strong>Entreprise :</strong> Unilog</p>
+                    <p><strong>Période :</strong> janvier 2025</p>
+                    <p>
+                        <strong>Objectif :</strong> développer le front-end de l'application
+                        avec le framework Angular.
+                    </p>
+                    <ul class="liste">
+                        <li>Utilisation d'API REST pour synchroniser les données en temps réel</li>
+                        <li>Interface fluide et réactive, adaptée aux besoins de l'entreprise</li>
+                    </ul>
+                </article>
+                <article class="carte colonne projet">
+                    <h3>Stage d'initiation</h3>
+                    <p>Site e-commerce d'équipements sportifs</p>
+                    <p><strong>Entreprise :</strong> E.D.S (Expert Dev Solutions)</p>
+                    <p><strong>Période :</strong> janvier 2024</p>
+                    <p>
+                        <strong>Objectif :</strong> concevoir et développer une plateforme
+                        de vente en ligne avec WordPress.
+                    </p>
+                    <ul class="liste">
+                        <li>Personnalisation de l'interface</li>
+                        <li>Parcours client pensé pour faciliter l'achat en ligne</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projets réalisés pendant mes études -->
+        <section>
+            <h2>Projets</h2>
+            <div class="colonnes">
+                <article class="carte colonne projet">
+                    <h3>Mystère Gourmand</h3>
+                    <p>Application de recettes avec des cartes NFC</p>
+                    <p>
+                        <strong>Objectif :</strong> afficher une recette dans une application
+                        mobile quand on scanne une carte NFC.
+                    </p>
+                    <ul class="liste">
+                        <li>Lecture de la carte par un module NFC relié à un ESP32</li>
+                        <li>Historique des recettes dans la partie « Mes recettes »</li>
+                        <li><strong>Technologies :</strong> ESP32, NFC, Flutter, Firebase et Spring Boot (API REST)</li>
+                    </ul>
+                </article>
+                <article class="carte colonne projet">
+                    <h3>Mon site web personnel</h3>
+                    <p>Mini-projet de Programmation Web I</p>
+                    <p>
+                        <strong>Objectif :</strong> créer un site de quatre pages
+                        avec HTML, CSS et JavaScript, sans framework.
+                    </p>
+                    <ul class="liste">
+                        <li>Réalisé à l'IIT, année universitaire 2026-2027</li>
+                        <li>Quiz corrigé en JavaScript</li>
+                        <li>Affichage adapté aux téléphones et aux tablettes</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Vidéo -->
+        <section>
+            <h2>En vidéo</h2>
+            <figure class="cadre video">
+                <video controls>
+                    <source src="videos/presentation.mp4" type="video/mp4">
+                    Votre navigateur ne peut pas lire cette vidéo.
+                </video>
+            </figure>
+        </section>
+
+        <!-- Liens externes : target="_blank" ouvre un nouvel onglet -->
+        <section>
+            <h2>Liens utiles</h2>
+            <ul class="liste">
+                <li><a href="https://iit.tn/" target="_blank">Site de l'IIT</a></li>
+                <li><a href="https://www.w3schools.com/" target="_blank">W3Schools</a> : cours et exercices (en anglais)</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Pied de page : le même sur toutes les pages -->
+    <footer>
+        <p>&copy; 2026 Le site d'Emna - Mini-projet de Programmation Web I, 1ère année GI</p>
+        <p><a href="contact.html">Me contacter</a> | <a href="#haut">Retour en haut</a></p>
+    </footer>
+</body>
+</html>

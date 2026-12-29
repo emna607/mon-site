@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Site d'Emna</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- En-tête : titre du site, menu -->
+    <header id="haut">
+        <a class="titre-site" href="index.html">Le site d'Emna &hearts;</a>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="quiz.html">Quiz</a>
+            <a class="actif" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Me contacter</h1>
+
+        <div class="colonnes">
+
+            <!-- Formulaire : vérifié par main.js -->
+            <section class="carte colonne">
+                <h2>Écrire un message</h2>
+                <form id="formContact">
+                    <div class="champ">
+                        <label for="nom">Votre nom</label>
+                        <input type="text" id="nom" name="nom">
+                    </div>
+                    <div class="champ">
+                        <label for="email">Votre email</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                    <div class="champ">
+                        <label for="sujet">Sujet</label>
+                        <input type="text" id="sujet" name="sujet">
+                    </div>
+                    <div class="champ">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="7"></textarea>
+                    </div>
+                    <p id="retourContact"></p>
+                    <button type="button" id="envoyer" class="bouton">Envoyer</button>
+                </form>
+            </section>
+
+            <!-- Aide à côté du formulaire -->
+            <aside class="carte aide">
+                <h2>Bon à savoir</h2>
+                <p>
+                    Le bouton « Envoyer » ouvre votre messagerie avec le message
+                    déjà écrit. Il reste à l'envoyer.
+                </p>
+                <p>Si rien ne s'ouvre, écrivez-moi directement :</p>
+                <p><a href="mailto:emnagar55@gmail.com">emnagar55@gmail.com</a></p>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- Pied de page : le même sur toutes les pages -->
+    <footer>
+        <p>&copy; 2026 Le site d'Emna - Mini-projet de Programmation Web I, 1ère année GI</p>
+        <p><a href="contact.html">Me contacter</a> | <a href="#haut">Retour en haut</a></p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
